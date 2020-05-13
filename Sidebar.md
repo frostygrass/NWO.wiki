@@ -1,6 +1,6 @@
 ***
 
-### Improvements To Sidebar/Menu
+## Improvements To Sidebar/Menu
 
 * Besides FAQ, add link to Wiki and other pages.
 * Add flair page with cursory background information regarding flairs.
