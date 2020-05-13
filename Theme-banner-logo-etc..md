@@ -10,3 +10,5 @@
 * Incorporate feedback into designs and repeat above step.
 * Don't add completed redesign features until finished with all aspects.
 * Once redesign has all been implemented, ask for feedback and fix anything that the general consensus deem needs to be changed, if anything at all. 
+
+to be continued...
